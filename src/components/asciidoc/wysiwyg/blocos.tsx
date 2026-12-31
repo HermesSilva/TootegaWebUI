@@ -433,9 +433,9 @@ const BlocoDeInclusao = memo(function BlocoDeInclusao({ bloco }: { bloco: Bloco 
     <Ilha bloco={bloco} titulo={tv.inclusao} icone={<FileInput size={14} aria-hidden="true" />} className="adc-bloco-inclusao" acao={abrir}>
       <div className="adc-ilha-campos">
         <span className="adc-ilha-prefixo">include::</span>
-        <input className="adc-ilha-campo adc-ilha-campo-largo" value={bloco.alvo} aria-label="include" readOnly={somenteLeitura} onChange={(pE) => atualizarBloco(bloco.id, { alvo: pE.target.value } as Partial<Bloco>)} />
+        <input className="adc-ilha-campo adc-ilha-campo-largo" value={bloco.alvo} aria-label={tv.inclusao} readOnly={somenteLeitura} onChange={(pE) => atualizarBloco(bloco.id, { alvo: pE.target.value } as Partial<Bloco>)} />
         <span className="adc-ilha-prefixo">[</span>
-        <input className="adc-ilha-campo" value={bloco.atributos ?? ''} aria-label="include attributes" readOnly={somenteLeitura} onChange={(pE) => atualizarBloco(bloco.id, { atributos: pE.target.value || undefined } as Partial<Bloco>)} />
+        <input className="adc-ilha-campo" value={bloco.atributos ?? ''} aria-label={tv.atributosDaInclusao} readOnly={somenteLeitura} onChange={(pE) => atualizarBloco(bloco.id, { atributos: pE.target.value || undefined } as Partial<Bloco>)} />
         <span className="adc-ilha-prefixo">]</span>
       </div>
     </Ilha>

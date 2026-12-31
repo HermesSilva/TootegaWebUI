@@ -221,6 +221,7 @@ export interface TextosDoEditorAsciiDoc {
     tarefaPendente: string;
     inclusao: string;
     abrirArquivoIncluido: string;
+    atributosDaInclusao: string;
     imagemNaoCarregada: string;
     atomoImagem: string;
     atomoNota: string;
@@ -499,6 +500,7 @@ export const TEXTOS_PADRAO: TextosDoEditorAsciiDoc = {
     tarefaPendente: 'Tarefa pendente',
     inclusao: 'Inclusão',
     abrirArquivoIncluido: 'Abrir o arquivo incluído',
+    atributosDaInclusao: 'Atributos da inclusão',
     imagemNaoCarregada: 'Imagem não carregada: {0}',
     atomoImagem: 'imagem',
     atomoNota: '[nota]',
